@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.15
+## Updated on 2026.12.21
 ## LLM Reasoning
 
 | Publish Date | Title | Authors | PDF | Code |
